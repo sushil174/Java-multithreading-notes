@@ -36,6 +36,8 @@ Once the first thread crosses the exit point of critical section, the second thr
 
 ### Synchronized
 
+^aa3705
+
 - Locking mechanism 
 - Used to restrict the access to a critical section or entire method to a single thread at a time.
 
