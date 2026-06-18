@@ -169,9 +169,9 @@ Solution to above deadlock code -
 
 ### Other Techniques (for complex systems with many locks)
 
-| Technique | Description |
-|-----------|-------------|
+| Technique                         | Description                                                                        |
+| --------------------------------- | ---------------------------------------------------------------------------------- |
 | **Watchdog / Deadlock Detection** | A background thread monitors for unresponsive threads and interrupts/restarts them |
-| **`tryLock()`** | Attempt to acquire a lock without blocking; if unavailable, back off and retry |
+| **`tryLock()`**                   | Attempt to acquire a lock without blocking; if unavailable, back off and retry     |
 
->  The [[Critical Section & Synchronization#^aa3705|synchronized]] keyword does **not** support `tryLock()` or thread interruption while waiting. Use `ReentrantLock` (covered in later lectures) for those features.
+>  The [[Critical Section & Synchronization#^aa3705|synchronized]] keyword does **not** support `tryLock()` or thread interruption while waiting. Use `ReentrantLock` for those features.
